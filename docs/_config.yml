@@ -22,15 +22,16 @@ title: Museum Fish Color Database
 email: rosamariorduna@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
   This is a collection of color data for fish collected from the Natural History Museum of Los Angeles County.
-baseurl: "" # the subpath of your site, e.g. /blog
+baseurl: "/CHAPTER_01" # the subpath of your site, e.g. /blog
 url: "" # the base hostname & protocol for your site, e.g. http://example.com
-twitter_username: jekyllrb
-github_username:  jekyll
+#twitter_username: jekyllrb
+github_username:  rosamariorduna
 
 # Build settings
-theme: just-the-docs
+remote_theme: just-the-docs/just-the-docs@v0.12.0
 plugins:
   - jekyll-feed
+  - jekyll-remote-theme
 
 # Exclude from processing.
 # The following items will not be processed, by default.
