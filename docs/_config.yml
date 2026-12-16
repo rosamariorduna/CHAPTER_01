@@ -18,7 +18,7 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: Museum Fish Color Data 
+title: Museum Fish Color Database 
 email: rosamariorduna@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
   This is a collection of color data for fish collected from the Natural History Museum of Los Angeles County.
