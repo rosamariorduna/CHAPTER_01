@@ -29,7 +29,7 @@ github_username:  rosamariorduna
 
 # Build settings
 remote_theme: just-the-docs/just-the-docs@v0.12.0
-plugins:
+plugins: 
   - jekyll-feed
   - jekyll-remote-theme
 
