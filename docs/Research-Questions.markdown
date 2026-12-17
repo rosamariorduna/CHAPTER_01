@@ -12,7 +12,8 @@ signal that is significantly correlated with the original patch coloration.
     - Prediction 1.2: Light color patches will be harder to identify from museum
 specimens and will have a reflectance signal that is not strongly correlated with
 the original patch coloration.
- *Rationale: Dark colors (blacks and browns) are produced by melanin in melanophores,
+
+*Rationale: Dark colors (blacks and browns) are produced by melanin in melanophores,
 which are more resistant to both leaching (caused by EtOH) and protein crosslinking
 (caused by formalin) due to their greater structural integrity (P .1.1). I predict light colors
 (yellows, oranges, reds) are more susceptible to leaching based on preliminary
