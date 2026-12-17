@@ -1,6 +1,6 @@
 ---
 layout: default
 title: Specimen Images
-parent: data
+parent: Data
 nav_order: 2
 ---
