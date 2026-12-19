@@ -7,7 +7,7 @@ nav_order: 1
 
 # Species list
 
-{% assign fish = site.data["LACMA-fish-data-2026"] %}
+{% assign fish = site.data["LACM-fish-data-2026"] %}
 
 <div class="table-wrapper">
 <table>
@@ -30,4 +30,4 @@ nav_order: 1
 </table>
 </div>
 
-[Download the Excel file]({{ '/assets/data/LACMA-fish-data-2026.xlsx' | relative_url }}){: .btn .btn-primary }
+[Download the Excel file]({{ '/assets/data/LACM-fish-data-2026.xlsx' | relative_url }}){: .btn .btn-primary }
