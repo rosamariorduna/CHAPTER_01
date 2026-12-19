@@ -7,17 +7,19 @@ nav_order: 1
 
 # Species list
 
+{% assign fish = site.data["LACMA-fish-data-2026"] %}
+
 <div class="table-wrapper">
 <table>
   <thead>
     <tr>
-    {% for column in site.data.LACMA-fish-data-2026[0] %}
+    {% for column in fish[0] %}
       <th>{{ column[0] }}</th>
     {% endfor %}
     </tr>
   </thead>
   <tbody>
-  {% for row in site.data.LACMA-fish-data-2026 %}
+  {% for row in fish %}
     <tr>
     {% for cell in row %}
       <td>{{ cell[1] }}</td>
@@ -28,4 +30,4 @@ nav_order: 1
 </table>
 </div>
 
-[Download the Excel file]({{ '/assets/data/LACM-fish-data-2026.xlsx' | relative_url }}){: .btn .btn-primary }
+[Download the Excel file]({{ '/assets/data/LACMA-fish-data-2026.xlsx' | relative_url }}){: .btn .btn-primary }
