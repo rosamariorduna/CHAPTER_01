@@ -11,13 +11,13 @@ nav_order: 1
 <table>
   <thead>
     <tr>
-    {% for column in site.data.lacma_fish_data_2026[0] %}
+    {% for column in site.data.LACMA-fish-data-2026[0] %}
       <th>{{ column[0] }}</th>
     {% endfor %}
     </tr>
   </thead>
   <tbody>
-  {% for row in site.data.lacma_fish_data_2026 %}
+  {% for row in site.data.LACMA-fish-data-2026 %}
     <tr>
     {% for cell in row %}
       <td>{{ cell[1] }}</td>
